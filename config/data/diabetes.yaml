@@ -1,0 +1,25 @@
+name: diabetes_risk
+data_module: data.synthetic_scms
+dataset_loader: diabetes
+results_subfolder: diabetes
+problem_type: classification
+fit_kwargs:
+  n_train: 3e6
+  n_test: 1e4
+  target: Y
+  consider_gam: False
+plot_kwargs:
+  subtract_univariate_observable: False
+  subtract_univariate_setting: True
+  center_univariate_observable: True
+  resolution: 100
+  shapley_feature_subset: null
+  shapley_xlim: [-1.0, 1.0]
+univariate_kwargs:
+  features: ['B']
+  colors: ['#e617c3']
+  n_samples: 1000
+  repetitions: 50
+  alpha: 0.1
+  linewidth: 0.6
+  feature_type: continuous # categorical or continuous

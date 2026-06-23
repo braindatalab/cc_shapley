@@ -1,0 +1,30 @@
+name: sachs_interventional
+data_module: data.real_world_scms
+dataset_loader: sachs_interventional
+results_subfolder: sachs_interventional
+problem_type: classification
+fit_kwargs:
+  n_train: 1e4
+  n_test: 1e4
+  target: PKA
+  consider_gam: False
+plot_kwargs:
+  subtract_univariate_observable: True
+  subtract_univariate_setting: True
+  center_univariate_observable: True
+  resolution: 100
+  shapley_alpha: 0.05
+  shapley_xlim: [-1.15, 1.15]
+  shapley_feature_subset: ['Jnk','PKC','P38']
+  multivariate_reduction: null
+univariate_kwargs:
+  features: ['Akt','Mek','PKA','Raf','PKC','P38','Jnk']
+  colors: ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2"]
+  n_samples: 2000
+  repetitions: 5
+  alpha: 0.3
+  linewidth: 0.6
+  markersize: 8
+  feature_type: categorical # categorical or continuous
+  
+

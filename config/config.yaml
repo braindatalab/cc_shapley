@@ -1,0 +1,7 @@
+defaults:
+  - data: diabetes_breakfast
+  - plotting: medium
+  - _self_
+
+results_folder: results
+create_results_folders: true

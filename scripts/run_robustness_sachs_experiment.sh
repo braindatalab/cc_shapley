@@ -1,0 +1,9 @@
+#!/bin/bash
+python compute_shapley_only_cc.py data=sachs_interventional 
+python compute_shapley_only_cc.py data=sachs_interventional_without_PKA_P38
+python compute_shapley_only_cc.py data=sachs_interventional_without_PKA_Jnk
+python compute_shapley_only_cc.py data=sachs_interventional_without_PKA_Mek
+python compute_shapley_only_cc.py data=sachs_interventional_without_Mek_Erk
+python compute_shapley_only_cc.py data=sachs_interventional_without_PKC_P38
+python compute_shapley_only_cc.py data=sachs_interventional_without_PKC_Jnk
+python compute_shapley_only_cc.py data=sachs_interventional_without_PKC_Raf
